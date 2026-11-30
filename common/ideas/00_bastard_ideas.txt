@@ -3571,7 +3571,7 @@ KOR_ideas = {
 AYU_ideas = {
 	start = {
 		global_manpower_modifier = 0.25
-		liberty_desire_from_subject_development = -0.2
+		cavalry_fire = 0.15
 	}
 	
 	bonus = {
@@ -3583,14 +3583,15 @@ AYU_ideas = {
 	}
 	free = yes
 
-	corvee_system = {
-		vassal_income = 0.2
+	white_elephant = {
+		cavalry_power = 0.1
 	}
 	phrai_luang = {
 		development_cost = -0.1
 	}
-	white_elephant = {
-		cavalry_power = 0.1
+	corvee_system = {
+		vassal_income = 0.2
+		liberty_desire_from_subject_development = -0.2
 	}
 	trading_links = {
 		diplomatic_reputation = 1

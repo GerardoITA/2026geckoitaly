@@ -711,6 +711,7 @@
  monopoly_privileges.11.b.tooltip:0 "We will be able to revoke the §YMonopoly on Slaves§! estate privilege."
  
  estate_nobles_strong_duchies_trigger_tooltip:0 "§Y[Root.GetName]§! has at least 2 vassals and marches."
+ estate_nobles_strong_duchies_with_tributaries_tooltip:0 "§Y[Root.GetName]§! has at least 2 eligible subjects. Tributaries count toward this requirement."
  estate_brahmins_hire_advisor:0 "Hire an Administrative Advisor"
  estate_brahmins_fire_advisor:0 "Fire our [Root.Adm_Advisor.GetTitle]"
  estate_rajput_hire_advisor:0 "Hire a Military Advisor"

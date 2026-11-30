@@ -32,10 +32,9 @@ public_welfare_act = {
 		full_idea_group = economic_ideas
 	}
 
-	defensiveness = 0.25
 	garrison_size = 0.5
-	garrison_damage = 0.25
-	military_tactics = 0.1
+	garrison_damage = 0.33
+	military_tactics = 0.15
 
 	effect = {}
 	removed_effect = {}
@@ -158,7 +157,7 @@ otto_per_mille = {
 
 	is_cossack_modifier = yes
 	cavalry_power = 0.15
-	shock_damage = 0.15
+	shock_damage = 0.20
 	
 	effect = {
 		add_country_modifier = {
@@ -469,7 +468,7 @@ the_mining_act = {
 
 	is_marine_modifier = yes
 	fire_damage_received = -0.10
-	morale_damage = 0.15
+	morale_damage = 0.20
 
 	
 	effect = {
@@ -647,10 +646,9 @@ superior_fortification_act = {
 		full_idea_group = defensive_ideas
 	}
 	
-	defensiveness = 0.33
-	military_tactics = 0.1
-	garrison_size = 0.25
-	garrison_damage = 0.25
+	military_tactics = 0.15
+	garrison_size = 0.5
+	garrison_damage = 0.33
 
 	effect = {}
 	removed_effect = {}
@@ -831,8 +829,8 @@ local_army_organisation = {
 
 	is_cossack_modifier = yes
 
-	infantry_power = 0.2
-	discipline = 0.025
+	infantry_power = 0.25
+	discipline = 0.05
 
 	effect = {
 		add_country_modifier = {
@@ -1222,10 +1220,9 @@ the_wooden_wall = {
 		full_idea_group = defensive_ideas
 	}
 	
-	defensiveness = 0.25
 	garrison_size = 0.5
-	garrison_damage = 0.25
-	shock_damage_received = -0.05
+	garrison_damage = 0.33
+	shock_damage_received = -0.075
 	
 	ai_will_do = {
 		factor = 1		
@@ -1855,8 +1852,8 @@ special_forces_act = {
 	}
 
 	is_cossack_modifier = yes
-	infantry_fire = 0.2
-	infantry_shock = 0.2
+	infantry_fire = 0.25
+	infantry_shock = 0.25
 
 	effect = {
 		add_country_modifier = {
@@ -1906,8 +1903,8 @@ special_forces_act_1 = {
 	}
 
 	is_cossack_modifier = yes
-	infantry_fire = 0.35
-	infantry_shock = 0.35
+	infantry_fire = 0.45
+	infantry_shock = 0.45
 
 	effect = {
 		add_country_modifier = {
@@ -1955,8 +1952,8 @@ special_forces_act_2 = {
 	}
 
 	is_cossack_modifier = yes
-	infantry_fire = 0.45
-	infantry_shock = 0.45
+	infantry_fire = 0.6
+	infantry_shock = 0.6
 
 	effect = {
 		add_country_modifier = {
@@ -2018,7 +2015,8 @@ edict_of_resistance = {
 
 
 	land_morale = 0.05
-	defensiveness = 0.33
+	garrison_size = 0.5
+	garrison_damage = 0.25
 
 	effect = {}
 	removed_effect = {}
@@ -2506,7 +2504,7 @@ black_chamber_act_1 = {
 		NOT = { has_active_policy = black_chamber_act_2 }
 	}
 
-	artillery_fire = 1
+	artillery_fire = 0.8
 
 	effect = {}
 	removed_effect = {}
@@ -2537,7 +2535,7 @@ black_chamber_act_2 = {
 		NOT = { has_active_policy = black_chamber_act_1 }
 	}
 
-	artillery_fire = 1.5
+	artillery_fire = 1.2
 
 	effect = {}
 	removed_effect = {}

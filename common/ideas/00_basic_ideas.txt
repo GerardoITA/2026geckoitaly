@@ -755,7 +755,7 @@ court_ideas = {
 
 	tranquil_coordination = {
 		reform_progress_growth = 0.2
-		technology_cost = -0.05
+		technology_cost = -0.1
 	}
 
 	long_echo = {
@@ -766,7 +766,7 @@ court_ideas = {
 	}
 
 	recognize_hierarchy = {
-		estate_interaction_cooldown_modifier = -0.25
+		estate_interaction_cooldown_modifier = -0.4
 		loyalty_change_on_revoked = 0.05
 	}
 
@@ -1121,7 +1121,7 @@ offensive_ideas = {
 		fire_damage = 0.15
 	}
 	engineer_corps = {
-		siege_ability = 0.25
+		siege_ability = 0.15
 		artillery_levels_available_vs_fort = 1
 	}
 	melee_combat_training = {

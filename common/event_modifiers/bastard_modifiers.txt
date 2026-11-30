@@ -155,7 +155,7 @@ fuck_you_no_switching_mid_war = {
 
 the_mining_act_global_negation = {
 	fire_damage_received = 0.10
-	morale_damage = -0.15
+	morale_damage = -0.20
 	
 }
 
@@ -163,7 +163,7 @@ the_mining_act_marine_bonus = {
 	is_marine_modifier = yes
 
 	fire_damage_received = -0.10
-	morale_damage = 0.15
+	morale_damage = 0.20
 	
 }
 
@@ -175,63 +175,63 @@ taxation_with_representation_marine_bonus = {
 	discipline = 0.075
 }
 underhanded_diplomacy_act_global_negation = {
-	infantry_power = -0.2
-	discipline = -0.025
+	infantry_power = -0.25
+	discipline = -0.05
 }
 
 underhanded_diplomacy_act_cossack_bonus = {
 	is_cossack_modifier = yes
 
-	infantry_power = 0.2
-	discipline = 0.025
+	infantry_power = 0.25
+	discipline = 0.05
 }
 
 
 special_forces_act_global_negation = {
-	infantry_fire = -0.2
-	infantry_shock = -0.2
+	infantry_fire = -0.25
+	infantry_shock = -0.25
 }
 
 special_forces_act_heavy_infantry_bonus = {
 	is_cossack_modifier = yes
-	infantry_fire = 0.2
-	infantry_shock = 0.2
+	infantry_fire = 0.25
+	infantry_shock = 0.25
 }
 
 
 special_forces_act_1_global_negation = {
-	infantry_fire = -0.35
-	infantry_shock = -0.35
-}
-
-special_forces_act_1_heavy_infantry_bonus = {
-	is_cossack_modifier = yes
-	infantry_fire = 0.35
-	infantry_shock = 0.35
-}
-
-
-special_forces_act_2_global_negation = {
 	infantry_fire = -0.45
 	infantry_shock = -0.45
 }
 
-special_forces_act_2_heavy_infantry_bonus = {
+special_forces_act_1_heavy_infantry_bonus = {
 	is_cossack_modifier = yes
 	infantry_fire = 0.45
 	infantry_shock = 0.45
 }
 
 
+special_forces_act_2_global_negation = {
+	infantry_fire = -0.6
+	infantry_shock = -0.6
+}
+
+special_forces_act_2_heavy_infantry_bonus = {
+	is_cossack_modifier = yes
+	infantry_fire = 0.6
+	infantry_shock = 0.6
+}
+
+
 otto_per_mille_global_negation = {
 	cavalry_power = -0.15
-	shock_damage = -0.15
+	shock_damage = -0.20
 }
 
 otto_per_mille_cossack_bonus = {
 	is_cossack_modifier = yes
 	cavalry_power = 0.15
-	shock_damage = 0.15
+	shock_damage = 0.20
 }
 
 gecko_pru_zollverein_domestic = {

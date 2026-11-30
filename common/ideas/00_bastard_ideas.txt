@@ -1194,7 +1194,7 @@ SGF_ideas = {
 AFG_ideas = {
 	start = {
 		army_tradition = 0.5
-		land_morale = 0.15
+		global_tax_modifier = 0.15
 	}
 	
 	bonus = {
@@ -1207,7 +1207,8 @@ AFG_ideas = {
 	free = yes
 	
 	pashtunwali = {
-		global_tax_modifier = 0.15
+		land_morale = 0.15
+		
 	}
 	shadows_of_the_hindu_kush = {
 		defensiveness = 0.25

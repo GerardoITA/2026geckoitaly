@@ -345,6 +345,10 @@ bastard_ned_formed = {
 }
 
 #mysore
+gecko_mysore_fall_of_vijayanagar = {
+	province_warscore_cost = -0.2
+}
+
 gecko_cannon_foundries = {
 	artillery_power = 0.05
 	army_tradition = 0.25

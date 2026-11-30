@@ -297,6 +297,10 @@ gc_mysore_branch_3 = {
 				name = "spoils_of_vijayanagar"
 				duration = 7300
 			}
+			add_country_modifier = {
+				name = "gecko_mysore_fall_of_vijayanagar"
+				duration = 3650
+			}
             raichur_doab_area = {
 				limit = {
 					NOT = { is_permanent_claim = ROOT	}

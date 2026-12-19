@@ -5,14 +5,14 @@ military_hegemon = {
 				NOT = { has_country_flag = halve_hegemony_requirements }
 				NOT = { has_country_flag = fra_enable_mil_hegemony_flag }
 			}
-			army_size = 1000
+			land_forcelimit = 2000
 		}
 		else_if = { 
 			limit = { 
 				is_or_was_tag = { tag = FRA } 
 			}
 			OR = { 
-				army_size = 1000 
+				land_forcelimit = 2000 
 				custom_trigger_tooltip = {
 					tooltip = fra_complete_mission_tt
 					OR = {
@@ -22,7 +22,7 @@ military_hegemon = {
 				}
 			}
 		}
-		else = { army_size = 500 }
+		else = { land_forcelimit = 1000 }
 		NOT = { any_other_great_power = { army_size = root } }
 		NOT = { has_country_modifier = lost_hegemony }
 	}

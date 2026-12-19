@@ -5,15 +5,20 @@ naval_hegemon = {
 				NOT = { has_country_flag = halve_hegemony_requirements }
 				NOT = { has_country_flag = jap_halve_naval_hegemony_requirements }
 			}
-			navy_size = 500
+			naval_forcelimit = 2000
 			NOT = { any_other_great_power = { num_of_heavy_ship = root } }
 		}
 		else = {
-			navy_size = 250
+			naval_forcelimit = 1000
 			NOT = { any_other_great_power = { num_of_heavy_ship = root } }
 		}
 		NOT = { has_country_modifier = lost_hegemony }
-		num_of_heavy_ship = 300
+		calc_true_if = {
+			amount = 4
+			all_subject_country = {
+				is_colonial_nation_of = root
+			}
+		}
 	}
 	
 	base = {

@@ -4,9 +4,9 @@ economic_hegemon = {
 			limit = {
 				NOT = { has_country_flag = halve_hegemony_requirements }
 			}
-			monthly_income = 1000 
+			monthly_income = 2500 
 		}
-		else = { monthly_income = 500 } 
+		else = { monthly_income = 1250 } 
 		NOT = { any_other_great_power = { monthly_income = root } }
 		NOT = { has_country_modifier = lost_hegemony }
 	}
